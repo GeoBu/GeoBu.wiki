@@ -44,7 +44,7 @@ GIS学習・教材
 * [OpenDroneMap](https://opendronemap.github.io/)
 
 #### OSM系
-* [uMap(https://umap.openstreetmap.fr/ja/)
+* [uMap](https://umap.openstreetmap.fr/ja/)
 * [uMapとOverpass API(overpass turbo)を使ってOpenStreetMatsuyaマップを作る](http://www.nofuture.tv/diary/20150623.html)
 * [overpass-api](https://overpass-api.de/)
 * [overpass turbo](http://overpass-turbo.eu/)
@@ -93,6 +93,8 @@ SDK
 * [オープンデータとは何か?](http://opendatahandbook.org/guide/ja/what-is-open-data/)
 * [e-stat](https://www.e-stat.go.jp/)
 * [ITダッシュボード](https://www.itdashboard.go.jp/)
+* [LocalWiki](https://ja.localwiki.org/)
+* [LinkData.org](http://linkdata.org/)
 
 ジオコーディングと住所
 ----
