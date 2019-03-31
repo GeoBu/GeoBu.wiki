@@ -21,4 +21,5 @@ Geo部情報共有
 -----
 * 清水さんのページは、面白いので参考に
     - [GUNMA GIS GEEK](https://shimz.me/)
-* [Blog - 合同会社 緑ＩＴ事務所](https://midoriit.com/blog.html)
+* 小池さんのところも参考になる
+   - [Blog - 合同会社 緑ＩＴ事務所](https://midoriit.com/blog.html)
