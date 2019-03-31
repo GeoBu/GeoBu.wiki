@@ -4,10 +4,11 @@ Geo部情報共有
 * Slack - https://geobu.slack.com/
 * GitHub - https://github.com/GeoBu/
 
-やりたいこと(気になっているもの、まずは並べます)
+やりたい事宣言 (気になっているもの、まずは並べます) 
 ----
-* やりたい事宣言。 Mapboxを使って、aiboをお散歩させたい
-* やりたい事２。本当にかわいく美しい地図をつくろう（MappinDropはデザインもビジネスの姿勢もかわいくない）
+* Mapboxを使って、aiboをお散歩させたい
+* 本当にかわいく美しい地図をつくろう（MappinDropはデザインもビジネスの姿勢もかわいくない）
+* M5Stackかobnizで「地図とIoT」
 * [Mapbox Unity](https://www.mapbox.com/unity/)
 * [ArcGIS online](https://www.esrij.com/products/arcgis-online/)
 * [kepler](https://kepler.gl/)
@@ -23,3 +24,11 @@ Geo部情報共有
     - [GUNMA GIS GEEK](https://shimz.me/)
 * 小池さんのところも参考になる
    - [Blog - 合同会社 緑ＩＴ事務所](https://midoriit.com/blog.html)
+
+GIS関連
+-----
+* [GIS実習オープン教材](http://gis-oer.csis.u-tokyo.ac.jp/)
+    - [GitHub](https://github.com/gis-oer/gis-oer/)
+
+
+
