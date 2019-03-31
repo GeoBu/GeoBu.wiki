@@ -6,9 +6,9 @@ Geo部情報共有
 
 やりたい事宣言 (気になっているもの、まずは並べます) 
 ----
-* Mapboxを使って、aiboをお散歩させたい
-* 本当にかわいく美しい地図をつくろう（MappinDropはデザインもビジネスの姿勢もかわいくない）
-* M5Stackかobnizで「地図とIoT」
+* [Mapbox](https://www.mapbox.com/)を使って、[aibo](https://aibo.sony.jp/)をお散歩させたい
+* 本当にかわいく美しい地図をつくろう（[MappinDrop](https://mappindrop.info-mapping.com/mobara/)はデザインもビジネスの姿勢もかわいくない）
+* [M5Stack](https://m5stack.com/)か[obniz](https://obniz.io/)で「地図とIoT」
 * [Mapbox Unity](https://www.mapbox.com/unity/)
 * [ArcGIS online](https://www.esrij.com/products/arcgis-online/)
 * [kepler](https://kepler.gl/)
