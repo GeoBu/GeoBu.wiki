@@ -18,6 +18,8 @@ Geo部情報共有
 * [読書会 - 国土地理院から始める地図とIoT](https://interface.cqpub.co.jp/magazine/201904/)
 * [Mapray](https://https://mapray.com/) 
 
+----
+
 参考になるページ
 -----
 * 清水さんのページは、面白いので参考に
@@ -35,27 +37,52 @@ GIS学習・教材
 ----
 * [geojson.io - 地理空間情報(GeoJSON)の作成・編集・共有が行えるWebサービス](http://geojson.io/)
 * [GPS Visualizer- kml ファイルなどの可視化サイト](http://www.gpsvisualizer.com/)
-* [QGIS](https://www.qgis.org/ja/site/index.html)
 * [ArcGIS online](https://www.esrij.com/products/arcgis-online/)
 * [kepler](https://kepler.gl/)
 * [Mapillary](https://www.mapillary.com/)
 * [Google Earth Studio](https://www.google.com/intl/ja/earth/studio/)
+* [OpenDroneMap](https://opendronemap.github.io/)
+
+#### OSM系
 * [uMap(https://umap.openstreetmap.fr/ja/)
+* [uMapとOverpass API(overpass turbo)を使ってOpenStreetMatsuyaマップを作る](http://www.nofuture.tv/diary/20150623.html)
+* [overpass-api](https://overpass-api.de/)
+* [overpass turbo](http://overpass-turbo.eu/)
+* [jauntful](https://jauntful.com/)
 
 SDK
 ----
+#### QGIS(Quantum GIS)
+* [QGIS](https://www.qgis.org/ja/site/index.html)
+
+#### PostGIS / PostgreSQL
+* [PostgreSQL](https://www.postgresql.org/)
+* [PostGIS](http://www.postgis.net/)
+* [pgRouting](http://pgrouting.org/)
+
+#### Python
+* [GeoDjango](https://docs.djangoproject.com/ja/2.1/ref/contrib/gis/)
+* [geopandas](http://geopandas.org/)
+
+#### JavaScript
 * [leaflet.js](https://leafletjs.com/)
 * [OpenLayers](https://openlayers.org/)
 * [Cesium.js](https://cesiumjs.org/)
 * [mapbox](https://docs.mapbox.com/)
 * [deck.gl](http://deck.gl/)
 * [Mapray](https://https://mapray.com/) 
+* [d3.js](https://d3js.org/)
+* [Turf.js](http://turfjs.org/)
+
+#### Other
+* [uDig](http://udig.refractions.net/)
 
 データ
 ----
 * [国土数値情報](http://nlftp.mlit.go.jp/ksj/)
 * [地図で見る統計(統計GIS)](https://www.e-stat.go.jp/gis)
 * [jSTAT MAP](https://jstatmap.e-stat.go.jp/jstatmap/main/base.html)
+* [みちびき（準天頂衛星システム：QZSS）の公式サイト](http://qzss.go.jp/index.html)
 
 オープンデータ
 ----
@@ -66,7 +93,6 @@ SDK
 * [オープンデータとは何か?](http://opendatahandbook.org/guide/ja/what-is-open-data/)
 * [e-stat](https://www.e-stat.go.jp/)
 * [ITダッシュボード](https://www.itdashboard.go.jp/)
-
 
 ジオコーディングと住所
 ----
