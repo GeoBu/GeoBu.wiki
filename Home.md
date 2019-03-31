@@ -133,13 +133,12 @@ SDK
 * [Tellus](https://www.tellusxdp.com/ja/)
 
 ### 学校・学会
+
 * [東京大学 生産技術研究所](http://www.iis.u-tokyo.ac.jp/ja/)
 * [東京大学 空間情報科学研究センター](http://www.csis.u-tokyo.ac.jp/)
 * [東京大学 地域未来社会連携研究機構](https://frs.c.u-tokyo.ac.jp/)
-
 * [東京大学 柴崎・関本研究室](http://shiba.iis.u-tokyo.ac.jp/)
 * [東京大学 関本研究室](http://sekilab.iis.u-tokyo.ac.jp/)
-
 * [土木学会](http://www.jsce.or.jp/)
 * [地理情報システム学会](https://www.gisa-japan.org/)
 * [日本地理学会](http://www.ajg.or.jp/)
