@@ -63,6 +63,7 @@ SDK
 * [data.go.jp](https://www.data.go.jp/)
 * [オープンデータとは何か?](http://opendatahandbook.org/guide/ja/what-is-open-data/)
 * [e-stat](https://www.e-stat.go.jp/)
+* [ITダッシュボード](https://www.itdashboard.go.jp/)
 
 
 ジオコーディングと住所
