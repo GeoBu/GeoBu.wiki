@@ -42,6 +42,7 @@ GIS学習・教材
 * [Mapillary](https://www.mapillary.com/)
 * [Google Earth Studio](https://www.google.com/intl/ja/earth/studio/)
 * [OpenDroneMap](https://opendronemap.github.io/)
+* [Maplat](https://github.com/code4nara/Maplat/wiki)
 
 #### OSM系
 * [uMap](https://umap.openstreetmap.fr/ja/)
@@ -49,6 +50,8 @@ GIS学習・教材
 * [overpass-api](https://overpass-api.de/)
 * [overpass turbo](http://overpass-turbo.eu/)
 * [jauntful](https://jauntful.com/)
+* [WheelMap]https://wheelmap.org/?locale=ja)
+* [Maps.Me](https://maps.me/)
 
 SDK
 ----
