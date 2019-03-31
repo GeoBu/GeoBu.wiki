@@ -35,6 +35,51 @@ GIS学習・教材
 ----
 * [geojson.io - 地理空間情報(GeoJSON)の作成・編集・共有が行えるWebサービス](http://geojson.io/)
 * [GPS Visualizer- kml ファイルなどの可視化サイト](http://www.gpsvisualizer.com/)
+* [QGIS](https://www.qgis.org/ja/site/index.html)
+* [ArcGIS online](https://www.esrij.com/products/arcgis-online/)
+* [kepler](https://kepler.gl/)
+* [Mapillary](https://www.mapillary.com/)
+
+SDK
+----
+* [leaflet.js](https://leafletjs.com/)
+* [OpenLayers](https://openlayers.org/)
+* [Cesium](https://cesiumjs.org/)
+* [mapbox](https://docs.mapbox.com/)
+* [deck.gl](http://deck.gl/)
+* [Mapray](https://https://mapray.com/) 
+
+データ
+----
+* [国土数値情報](http://nlftp.mlit.go.jp/ksj/)
+* [地図で見る統計(統計GIS)](https://www.e-stat.go.jp/gis)
+* [jSTAT MAP](https://jstatmap.e-stat.go.jp/jstatmap/main/base.html)
+
+オープンデータ
+----
+* [総務省 地方公共団体のオープンデータの推進](http://www.soumu.go.jp/menu_seisaku/ictseisaku/ictriyou/opendata/index.html)
+    * [オープンデータ研修ポータル](https://www.opendata-training.org/)
+* [オープンデータ | 政府CIOポータル](https://cio.go.jp/policy-opendata)
+* [data.go.jp](https://www.data.go.jp/)
+* [オープンデータとは何か?](http://opendatahandbook.org/guide/ja/what-is-open-data/)
+* [e-stat](https://www.e-stat.go.jp/)
+
+
+ジオコーディングと住所
+----
+* [東京大学空間情報科学研究センター CSVアドレスマッチングサービス](http://newspat.csis.u-tokyo.ac.jp/geocode-cgi/geocode.cgi?action=start)
+* [国立情報学研究所（NII） GeoNLP](https://geonlp.ex.nii.ac.jp/)
+* [ExcelGeo](http://excelgeo.itdart.org/)
+* [簡易逆ジオコーディングサービス](http://www.finds.jp/rgeocode/index.html.ja)
+* [tokoro](https://github.com/cognitom/tokoro)
+* [Nominatim](https://nominatim.openstreetmap.org/)
+* [Pelias](https://github.com/pelias/pelias)
+* [GeoNames.jp](http://geonames.jp/)
+* [国土交通省 位置参照情報ダウンロードサービス](http://nlftp.mlit.go.jp/isj/)
+* [電子国土基本図（地名情報）「住居表示住所」](http://www.gsi.go.jp/kihonjohochousa/jukyo_jusho.html)
+* [地名集日本（GAZETTEER OF JAPAN)](http://www.gsi.go.jp/kihonjohochousa/gazetteer.html)
+* [ジオコーディングと住所データ](https://qiita.com/nyampire/items/d74dcde6e57f793ab0c1)
+* [OpenAddress](https://openaddresses.io/)
 
 組織・団体
 ----
@@ -68,5 +113,3 @@ GIS学習・教材
 * [地理情報システム学会](https://www.gisa-japan.org/)
 * [日本地理学会](http://www.ajg.or.jp/)
 * [人文地理学会](http://hgsj.org/)
-
-
