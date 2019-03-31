@@ -39,12 +39,14 @@ GIS学習・教材
 * [ArcGIS online](https://www.esrij.com/products/arcgis-online/)
 * [kepler](https://kepler.gl/)
 * [Mapillary](https://www.mapillary.com/)
+* [Google Earth Studio](https://www.google.com/intl/ja/earth/studio/)
+* [uMap(https://umap.openstreetmap.fr/ja/)
 
 SDK
 ----
 * [leaflet.js](https://leafletjs.com/)
 * [OpenLayers](https://openlayers.org/)
-* [Cesium](https://cesiumjs.org/)
+* [Cesium.js](https://cesiumjs.org/)
 * [mapbox](https://docs.mapbox.com/)
 * [deck.gl](http://deck.gl/)
 * [Mapray](https://https://mapray.com/) 
