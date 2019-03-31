@@ -30,5 +30,7 @@ GIS関連
 * [GIS実習オープン教材](http://gis-oer.csis.u-tokyo.ac.jp/)
     - [GitHub](https://github.com/gis-oer/gis-oer/)
 
-
+ツール類
+----
+* [geojson.io - 地理空間情報(GeoJSON)の作成・編集・共有が行えるWebサービス](http://geojson.io/)
 
