@@ -50,7 +50,7 @@ GIS学習・教材
 * [overpass-api](https://overpass-api.de/)
 * [overpass turbo](http://overpass-turbo.eu/)
 * [jauntful](https://jauntful.com/)
-* [WheelMap]https://wheelmap.org/?locale=ja)
+* [WheelMap](https://wheelmap.org/?locale=ja)
 * [Maps.Me](https://maps.me/)
 
 SDK
