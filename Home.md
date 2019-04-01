@@ -131,7 +131,6 @@ SDK
 * [G空間情報センター](https://www.geospatial.jp/)
 * [OpenStreetMap Wiki](https://wiki.openstreetmap.org/) 
 * [地理空間情報ライブラリー](http://geolib.gsi.go.jp/)
-* [日本デジタル道路地図協会](http://www.drm.jp/)
 * [Tellus](https://www.tellusxdp.com/ja/)
 
 ### 学校・学会
@@ -153,7 +152,10 @@ SDK
 * [公益財団法人 国土地理協会](http://www.kokudo.or.jp/)
 * [公益財団法人 日本交通公社](https://www.jtb.or.jp/)
 * [公益社団法人 日本測量協会](http://www.jsurvey.jp/)
+* [公益財団法人 日本測量調査技術協会](https://www.sokugikyo.or.jp/)
+* [一般財団法人 日本デジタル道路地図協会](http://www.drm.jp/)
 * [一般財団法人 日本水路協会](https://www.jha.or.jp/)
 * [一般財団法人 日本地図センター](http://www.jmc.or.jp/)
 * [特定非営利活動法人　世界遺産アカデミー](https://wha.or.jp/)
 * [一般社団法人社会基盤情報流通推進協議会(AIGID)](http://aigid.jp/)
+* [一般社団法人地図調製技術協会](http://www.chichokyo.jp/)
