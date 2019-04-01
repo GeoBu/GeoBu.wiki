@@ -153,6 +153,7 @@ SDK
 * [公益財団法人 日本交通公社](https://www.jtb.or.jp/)
 * [公益社団法人 日本測量協会](http://www.jsurvey.jp/)
 * [公益財団法人 日本測量調査技術協会](https://www.sokugikyo.or.jp/)
+* [公益財団法人日本交通管理技術協会](https://www.tmt.or.jp/)
 * [一般財団法人 日本デジタル道路地図協会](http://www.drm.jp/)
 * [一般財団法人 日本水路協会](https://www.jha.or.jp/)
 * [一般財団法人 日本地図センター](http://www.jmc.or.jp/)
