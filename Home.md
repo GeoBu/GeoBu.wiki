@@ -158,6 +158,7 @@ SDK
 * [一般財団法人 日本デジタル道路地図協会](http://www.drm.jp/)
 * [一般財団法人 日本水路協会](https://www.jha.or.jp/)
 * [一般財団法人 日本地図センター](http://www.jmc.or.jp/)
-* [特定非営利活動法人　世界遺産アカデミー](https://wha.or.jp/)
+* [特定非営利活動法人 ITS Japan](http://www.its-jp.org/)
+* [特定非営利活動法人 世界遺産アカデミー](https://wha.or.jp/)
 * [一般社団法人 社会基盤情報流通推進協議会(AIGID)](http://aigid.jp/)
 * [一般社団法人 地図調製技術協会](http://www.chichokyo.jp/)
