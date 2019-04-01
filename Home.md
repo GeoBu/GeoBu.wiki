@@ -148,6 +148,11 @@ SDK
 * [人文地理学会](http://hgsj.org/)
 * [日本地図学会](http://jcacj.org/)
 
+#### 研究所
+* [NIED｜防災科学技術研究所](http://www.bosai.go.jp/)
+* [国立研究開発法人 土木研究所](https://www.pwri.go.jp/)
+* [農研機構 | 国立研究開発法人農業・食品産業技術総合研究機構](http://www.naro.affrc.go.jp/)
+
 #### 協会
 * [公益財団法人 国土地理協会](http://www.kokudo.or.jp/)
 * [公益財団法人 日本交通公社](https://www.jtb.or.jp/)
