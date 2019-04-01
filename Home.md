@@ -131,19 +131,29 @@ SDK
 * [G空間情報センター](https://www.geospatial.jp/)
 * [OpenStreetMap Wiki](https://wiki.openstreetmap.org/) 
 * [地理空間情報ライブラリー](http://geolib.gsi.go.jp/)
-* [日本地図センター](http://www.jmc.or.jp/)
 * [日本デジタル道路地図協会](http://www.drm.jp/)
 * [Tellus](https://www.tellusxdp.com/ja/)
 
 ### 学校・学会
+#### 大学
 * [東京大学 生産技術研究所](http://www.iis.u-tokyo.ac.jp/ja/)
 * [東京大学 空間情報科学研究センター](http://www.csis.u-tokyo.ac.jp/)
 * [東京大学 地域未来社会連携研究機構](https://frs.c.u-tokyo.ac.jp/)
 * [東京大学 柴崎・関本研究室](http://shiba.iis.u-tokyo.ac.jp/)
 * [東京大学 関本研究室](http://sekilab.iis.u-tokyo.ac.jp/)
+
+#### 学会
 * [土木学会](http://www.jsce.or.jp/)
 * [地理情報システム学会](https://www.gisa-japan.org/)
 * [日本地理学会](http://www.ajg.or.jp/)
 * [人文地理学会](http://hgsj.org/)
 * [日本地図学会](http://jcacj.org/)
-* [国土地理協会](http://www.kokudo.or.jp/)
+
+#### 協会
+* [公益財団法人 国土地理協会](http://www.kokudo.or.jp/)
+* [公益財団法人 日本交通公社](https://www.jtb.or.jp/)
+* [公益社団法人 日本測量協会](http://www.jsurvey.jp/)
+* [一般財団法人 日本水路協会](https://www.jha.or.jp/)
+* [一般財団法人 日本地図センター](http://www.jmc.or.jp/)
+* [特定非営利活動法人　世界遺産アカデミー](https://wha.or.jp/)
+* [一般社団法人社会基盤情報流通推進協議会(AIGID)](http://aigid.jp/)
