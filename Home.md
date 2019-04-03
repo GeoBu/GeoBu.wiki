@@ -1,6 +1,11 @@
+ホーム
+-----
+GIS、地図(Map)、土木インフラデータ等の情報共有を目指すコミュニティです
+楽しみながら、勉強会等をやっていきたいと思います
+
 Geo部情報共有
 ----
-* Facebookグループ - https://www.facebook.com/groups/343547609619924/
+* Facebookグループ - https://www.facebook.com/groups/137328147035206/
 * Slack - https://geobu.slack.com/
 * GitHub - https://github.com/GeoBu/
 
