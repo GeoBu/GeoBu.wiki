@@ -74,6 +74,9 @@ SDK
 * [Python公式ページ](https://www.python.org/)
 * [Python Boot Camp テキスト](https://pycamp.pycon.jp/textbook/index.html)
 * [Python関連の参考Webサイト](https://pycamp.pycon.jp/textbook/8_nextstep.html#web)
+* [PEP8: Pythonコードのコーディング規約](https://pep8-ja.readthedocs.io/ja/latest/)
+
+#### GEO系
 * [geopandasの公式ページ](http://geopandas.org/)
 
 #### Python自然言語処理
@@ -86,6 +89,7 @@ SDK
 * [Django Jaの公式ページ](https://djangoproject.jp/)
 * [GeoDjangoの公式ページ](https://docs.djangoproject.com/ja/2.1/ref/contrib/gis/)
 * [Django Girls のチュートリアル](https://tutorial.djangogirls.org/ja/)
+* [モダンDjango入門](https://codezine.jp/article/corner/723)
 * [akiyokoさんの本:現場で使える Django の教科書《基礎編》&《実践編》](https://akiyoko.booth.pm/)
 
 #### JavaScript
@@ -99,6 +103,7 @@ SDK
 * [Turf.js](http://turfjs.org/)
 
 #### GTFS
+* [GTFS-JP](https://www.gtfs.jp/)
 * [gtfspy-webviz](https://github.com/CxAalto/gtfspy-webviz
 
 #### Other
