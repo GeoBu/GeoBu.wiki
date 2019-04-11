@@ -104,7 +104,7 @@ SDK
 
 #### GTFS
 * [GTFS-JP](https://www.gtfs.jp/)
-* [gtfspy-webviz](https://github.com/CxAalto/gtfspy-webviz
+* [gtfspy-webviz](https://github.com/CxAalto/gtfspy-webviz)
 
 #### Other
 * [uDig](http://udig.refractions.net/)
