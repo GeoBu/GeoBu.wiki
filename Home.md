@@ -71,14 +71,18 @@ SDK
 * [pgRouting](http://pgrouting.org/)
 
 #### Python
+* [Python公式ページ](https://www.python.org/)
 * [Python Boot Camp テキスト](https://pycamp.pycon.jp/textbook/index.html)
+* [Python関連の参考Webサイト](https://pycamp.pycon.jp/textbook/8_nextstep.html#web)
 * [geopandasの公式ページ](http://geopandas.org/)
+
+#### Pythonツール
+* [Python による日本語自然言語処理](http://www.nltk.org/book-jp/ch12.html)
 
 ### Django
 * [Djangoの公式ページ](https://www.djangoproject.com/)
 * [Django Jaの公式ページ](https://djangoproject.jp/)
 * [GeoDjangoの公式ページ](https://docs.djangoproject.com/ja/2.1/ref/contrib/gis/)
-
 * [Django Girls のチュートリアル](https://tutorial.djangogirls.org/ja/)
 * [akiyokoさんの本:現場で使える Django の教科書《基礎編》&《実践編》](https://akiyoko.booth.pm/)
 
