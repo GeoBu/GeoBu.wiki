@@ -71,8 +71,16 @@ SDK
 * [pgRouting](http://pgrouting.org/)
 
 #### Python
-* [GeoDjango](https://docs.djangoproject.com/ja/2.1/ref/contrib/gis/)
-* [geopandas](http://geopandas.org/)
+* [Python Boot Camp テキスト](https://pycamp.pycon.jp/textbook/index.html)
+* [geopandasの公式ページ](http://geopandas.org/)
+
+### Django
+* [Djangoの公式ページ](https://www.djangoproject.com/)
+* [Django Jaの公式ページ](https://djangoproject.jp/)
+* [GeoDjangoの公式ページ](https://docs.djangoproject.com/ja/2.1/ref/contrib/gis/)
+
+* [Django Girls のチュートリアル](https://tutorial.djangogirls.org/ja/)
+* [akiyokoさんの本:現場で使える Django の教科書《基礎編》&《実践編》](https://akiyoko.booth.pm/)
 
 #### JavaScript
 * [leaflet.js](https://leafletjs.com/)
