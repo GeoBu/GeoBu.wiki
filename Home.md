@@ -76,8 +76,10 @@ SDK
 * [Python関連の参考Webサイト](https://pycamp.pycon.jp/textbook/8_nextstep.html#web)
 * [geopandasの公式ページ](http://geopandas.org/)
 
-#### Pythonツール
+#### Python自然言語処理
 * [Python による日本語自然言語処理](http://www.nltk.org/book-jp/ch12.html)
+* [Pythonで動く形態素解析ツール「nagisa」](https://upura.hatenablog.com/entry/2018/09/18/203540)
+* [Janome (蛇の目):Python で書かれた，辞書内包の形態素解析器](https://mocobeta.github.io/janome/)
 
 ### Django
 * [Djangoの公式ページ](https://www.djangoproject.com/)
@@ -95,6 +97,9 @@ SDK
 * [Mapray](https://https://mapray.com/) 
 * [d3.js](https://d3js.org/)
 * [Turf.js](http://turfjs.org/)
+
+#### GTFS
+* [gtfspy-webviz](https://github.com/CxAalto/gtfspy-webviz
 
 #### Other
 * [uDig](http://udig.refractions.net/)
