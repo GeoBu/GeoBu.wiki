@@ -33,6 +33,8 @@ Geo部情報共有
    - [Blog - 合同会社 緑ＩＴ事務所](https://midoriit.com/blog.html)
 * 桐本さんのページ (GIS engineer, web engineer)
    - [memo](https://day-journal.com/memo/)
+* 現役GISエンジニアの技術紹介ブログ。主にPythonを使用。
+   - [GIS奮闘記](https://www.gis-py.com/)
 
 GIS学習・教材
 -----
